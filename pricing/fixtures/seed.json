@@ -1,0 +1,337 @@
+[
+  {
+    "model": "pricing.feature",
+    "pk": 1,
+    "fields": {
+      "name": "Authentication",
+      "fe_hours": 20,
+      "be_hours": 12,
+      "infra_hours": 2,
+      "default_complexity": 1.0
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 2,
+    "fields": {
+      "name": "User Profile & Settings",
+      "fe_hours": 16,
+      "be_hours": 12,
+      "infra_hours": 2,
+      "default_complexity": 1.0
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 3,
+    "fields": {
+      "name": "Payments Integration",
+      "fe_hours": 18,
+      "be_hours": 22,
+      "infra_hours": 4,
+      "default_complexity": 1.2
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 4,
+    "fields": {
+      "name": "Admin Panel",
+      "fe_hours": 24,
+      "be_hours": 30,
+      "infra_hours": 4,
+      "default_complexity": 1.1
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 5,
+    "fields": {
+      "name": "Push Notifications",
+      "fe_hours": 12,
+      "be_hours": 8,
+      "infra_hours": 2,
+      "default_complexity": 1.0
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 6,
+    "fields": {
+      "name": "Reports & Dashboards",
+      "fe_hours": 20,
+      "be_hours": 24,
+      "infra_hours": 4,
+      "default_complexity": 1.2
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 7,
+    "fields": {
+      "name": "Search & Filters",
+      "fe_hours": 16,
+      "be_hours": 16,
+      "infra_hours": 2,
+      "default_complexity": 1.0
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 8,
+    "fields": {
+      "name": "Chat/Messaging",
+      "fe_hours": 24,
+      "be_hours": 28,
+      "infra_hours": 4,
+      "default_complexity": 1.2
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 9,
+    "fields": {
+      "name": "File Uploads",
+      "fe_hours": 14,
+      "be_hours": 12,
+      "infra_hours": 2,
+      "default_complexity": 1.0
+    }
+  },
+  {
+    "model": "pricing.feature",
+    "pk": 10,
+    "fields": {
+      "name": "Geo/Maps",
+      "fe_hours": 16,
+      "be_hours": 18,
+      "infra_hours": 2,
+      "default_complexity": 1.1
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 100,
+    "fields": {
+      "category": "Mobile",
+      "name": "Flutter"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 101,
+    "fields": {
+      "category": "Mobile",
+      "name": "React Native"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 102,
+    "fields": {
+      "category": "Web",
+      "name": "React + Node"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 103,
+    "fields": {
+      "category": "Web",
+      "name": "Django + React"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 104,
+    "fields": {
+      "category": "ERP",
+      "name": "Odoo"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 105,
+    "fields": {
+      "category": "CRM",
+      "name": "Custom CRM (Django)"
+    }
+  },
+  {
+    "model": "pricing.techstack",
+    "pk": 106,
+    "fields": {
+      "category": "Custom",
+      "name": "Python Microservices"
+    }
+  },
+  {
+    "model": "pricing.module",
+    "pk": 200,
+    "fields": {
+      "name": "Core Auth",
+      "features": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "model": "pricing.module",
+    "pk": 201,
+    "fields": {
+      "name": "Commerce",
+      "features": [
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "model": "pricing.module",
+    "pk": 202,
+    "fields": {
+      "name": "Communication",
+      "features": [
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 300,
+    "fields": {
+      "role": "Project Manager",
+      "inr_per_hr": 2200
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 301,
+    "fields": {
+      "role": "Tech Lead",
+      "inr_per_hr": 2500
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 302,
+    "fields": {
+      "role": "Senior Dev",
+      "inr_per_hr": 2000
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 303,
+    "fields": {
+      "role": "Mid Dev",
+      "inr_per_hr": 1500
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 304,
+    "fields": {
+      "role": "Junior Dev",
+      "inr_per_hr": 900
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 305,
+    "fields": {
+      "role": "QA",
+      "inr_per_hr": 1000
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 306,
+    "fields": {
+      "role": "Designer",
+      "inr_per_hr": 1200
+    }
+  },
+  {
+    "model": "pricing.rolerate",
+    "pk": 307,
+    "fields": {
+      "role": "DevOps",
+      "inr_per_hr": 1800
+    }
+  },
+  {
+    "model": "pricing.teamtemplate",
+    "pk": 400,
+    "fields": {
+      "name": "Small",
+      "team_fte": 3,
+      "project_manager_pct": 0.1,
+      "techlead_pct": 0.1,
+      "seniordev_pct": 0.15,
+      "middev_pct": 0.25,
+      "juniordev_pct": 0.15,
+      "qa_pct": 0.1,
+      "designer_pct": 0.1,
+      "devops_pct": 0.05
+    }
+  },
+  {
+    "model": "pricing.teamtemplate",
+    "pk": 401,
+    "fields": {
+      "name": "Medium",
+      "team_fte": 6,
+      "project_manager_pct": 0.1,
+      "techlead_pct": 0.1,
+      "seniordev_pct": 0.2,
+      "middev_pct": 0.25,
+      "juniordev_pct": 0.15,
+      "qa_pct": 0.1,
+      "designer_pct": 0.05,
+      "devops_pct": 0.05
+    }
+  },
+  {
+    "model": "pricing.teamtemplate",
+    "pk": 402,
+    "fields": {
+      "name": "Large",
+      "team_fte": 10,
+      "project_manager_pct": 0.1,
+      "techlead_pct": 0.1,
+      "seniordev_pct": 0.25,
+      "middev_pct": 0.25,
+      "juniordev_pct": 0.1,
+      "qa_pct": 0.1,
+      "designer_pct": 0.05,
+      "devops_pct": 0.05
+    }
+  },
+  {
+    "model": "pricing.exchangerate",
+    "pk": 500,
+    "fields": {
+      "currency": "INR",
+      "rate_to_inr": 1.0
+    }
+  },
+  {
+    "model": "pricing.exchangerate",
+    "pk": 501,
+    "fields": {
+      "currency": "USD",
+      "rate_to_inr": 0.012
+    }
+  },
+  {
+    "model": "pricing.exchangerate",
+    "pk": 502,
+    "fields": {
+      "currency": "EUR",
+      "rate_to_inr": 0.011
+    }
+  }
+]

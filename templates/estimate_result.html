@@ -1,0 +1,18 @@
+
+{% extends "base.html" %}
+{% block content %}
+<article>
+  <h3>Estimate Result</h3>
+  <ul>
+    <li><strong>Project Type:</strong> {{ project_type }}</li>
+    <li><strong>Base Currency:</strong> {{ base_currency }}</li>
+    <li><strong>Complexity:</strong> {{ complexity }} (x{{ cmult }})</li>
+    <li><strong>Team FTE:</strong> {{ team_fte }}</li>
+    <li><strong>Total Hours:</strong> {{ total_hours }}</li>
+    <li><strong>Estimated Weeks:</strong> {{ est_weeks }}</li>
+    <li><strong>Total Cost (INR):</strong> {{ total_cost_inr }}</li>
+    <li><strong>Total Cost ({{ base_currency }}):</strong> {{ total_cost_converted }}</li>
+  </ul>
+  <a href="/estimate/">Back</a>
+</article>
+{% endblock %}
